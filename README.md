@@ -17,12 +17,12 @@ This project analyzes how **stress, sleep, and social media usage** impact **pro
 
 ## Visualizations
 
-Stress distribution
-Stress vs Productivity
-Sleep vs Stress
-Social media usage vs stress
-Platform preference by age group
-Correlation heatmap
+* Stress distribution
+* Stress vs Productivity
+* Sleep vs Stress
+* Social media usage vs stress
+* Platform preference by age group
+* Correlation heatmap
 
 ##  Tech Tools
 
