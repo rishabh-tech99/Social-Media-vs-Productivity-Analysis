@@ -24,7 +24,7 @@ This project analyzes how **stress, sleep, and social media usage** impact **pro
 * Platform preference by age group
 * Correlation heatmap
 
-##  Tech Tools
+##  Tech Tools/Libraries used
 
 * Python
 * Pandas
