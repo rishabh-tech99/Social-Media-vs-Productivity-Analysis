@@ -7,11 +7,11 @@ This project analyzes how **stress, sleep, and social media usage** impact **pro
 
 ##  Key Insights
 
-* Moderate stress (4–6) leads to best productivity
-* Less sleep increases stress significantly
-* High social media usage contributes to higher stress
-* Burnout is linked to high stress + low sleep
-* Job type influences stress levels
+* Moderate stress (4–6) leads to best productivity.
+* Less sleep increases stress significantly.
+* High social media usage contributes to higher stress.
+* Burnout is linked to high stress + low sleep.
+* Job type influences stress levels.
 
 ---
 
